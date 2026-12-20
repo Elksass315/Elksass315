@@ -8,7 +8,7 @@ Backend engineer building ride-hailing, delivery and real-time platforms with **
 Open to backend roles with relocation to the GCC, or fully remote. [LinkedIn](https://www.linkedin.com/in/omar-elksass/) · qsasomar@gmail.com
 
 ### What I'm building
-- **ALA Ride**: sole backend engineer of a rides + food-delivery + parcels super-app. H3/PostGIS dispatch, live tracking over WebSockets, wallets and weekly payouts, 5 languages. 165+ PRs in under 3 months.
+- **ALA Ride**: sole backend engineer of a rides + food-delivery + parcels super-app. Redis geo dispatch with detour-aware matching, live tracking over WebSockets, wallets and weekly payouts, 5 languages. 165+ PRs in under 3 months.
 - **ALQ Academy**: a full learning platform for individuals and companies. 36 NestJS modules, Paymob payments, ~770 test files.
 - **ALA Meet**: video rooms with live AI captions (LiveKit, Deepgram, self-hosted Supabase).
 - **Call 99**: on-demand car and tow-truck services, 36 NestJS modules.
